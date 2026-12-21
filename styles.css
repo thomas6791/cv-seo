@@ -267,6 +267,45 @@ body {
     line-height: 1.6;
 }
 
+/* Cards de projets */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: calc(var(--spacing-unit) * 1.5);
+}
+
+.project-card {
+    display: block;
+    padding: calc(var(--spacing-unit) * 1.5);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: #fff;
+    color: inherit;
+    text-decoration: none;
+}
+
+.project-card h3 {
+    font-size: 1.05rem;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.project-description {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+a.project-card {
+    transition: all 0.3s ease;
+}
+
+a.project-card:hover,
+a.project-card:focus-visible {
+    border-color: var(--primary-color);
+    box-shadow: 0 4px 12px rgba(2, 63, 124, 0.15);
+    transform: translateY(-3px);
+}
+
 /* Grille de langues */
 .languages-grid {
     display: grid;
@@ -403,6 +442,7 @@ body {
     }
 
     .skills-grid,
+    .projects-grid,
     .languages-grid {
         grid-template-columns: 1fr;
     }
